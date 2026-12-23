@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar Malam Becak Kart — Nusantara Night GP</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Pasar Malam Becak Kart racing game"></canvas>
+  <section id="menu" class="panel">
+    <p class="kicker">NUSANTARA NIGHT GP · 3 LAPS · 8 RACERS</p>
+    <h1>PASAR MALAM<br><span>BECAK KART</span></h1>
+    <p class="tag">Drift a lantern-lit becak-kart past sate stalls and the bianglala.
+      Grab cabai turbo, raise a kerupuk shield, drop a banana peel — and cross the finish first.</p>
+    <div class="keys">
+      <span><b>W / ↑</b> gas</span><span><b>A D / ← →</b> steer</span>
+      <span><b>Shift</b> drift</span><span><b>Space</b> use item</span>
+      <span><b>S / ↓</b> brake</span><span><b>P</b> pause</span><span><b>M</b> sound</span>
+    </div>
+    <button id="startBtn" type="button">▶ START RACE</button>
+    <p class="hint">Mouse: hold left / right side of the track to steer. Shortcut: the dirt alley by the big warung sign.</p>
+  </section>
+  <section id="results" class="panel hidden">
+    <p class="kicker">FINISH</p>
+    <h2 id="resultTitle">🏁 1st place!</h2>
+    <ol id="resultList"></ol>
+    <button id="againBtn" type="button">↻ RACE AGAIN</button>
+  </section>
+  <div id="touchHint">◀ hold to steer ▶</div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
